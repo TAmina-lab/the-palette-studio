@@ -2,6 +2,8 @@
 
 A responsive eyeshadow palette concept built with HTML and CSS.
 
+**[✨ View Live Website](https://tamina-lab.github.io/the-palette-studio/)**
+
 **The Palette Studio** is a personal front-end project inspired by the FreeCodeCamp color markers exercise. The original exercise was transformed into a visual representation of a luxury makeup product.
 
 The project features a soft, romantic aesthetic with warm neutral eyeshadow shades, champagne-inspired metallic details, and minimalist typography.
