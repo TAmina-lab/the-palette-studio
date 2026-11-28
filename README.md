@@ -48,7 +48,7 @@ To view the project locally:
 1. Clone the repository:
 
    ```bash
-   git clone https://tamina-lab.github.io/the-palette-studio/
+   git clone https://github.com/TAmina-lab/the-palette-studio.git
    ```
 
 2. Open the project folder.
