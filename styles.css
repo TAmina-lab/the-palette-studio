@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  background-color: #F6E9E5;
+  background-color: #f6e9e5;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -20,7 +20,7 @@ header {
   justify-content: center;
   align-items: center;
   gap: 12px;
-  background-color: #D6A49A;
+  background-color: #d6a49a;
   padding: 35px 20px;
 }
 
@@ -55,8 +55,8 @@ header p {
 }
 
 .palette {
-  max-width: 850px;
-  width: 80%;
+  max-width: 720px;
+  width: 70%;
   padding: 18px 0;
   border-radius: 24px;
   background: linear-gradient(
@@ -70,7 +70,7 @@ header p {
 }
 
 .palette-lid {
-  height: 130px;
+  height: 170px;
   width: 95%;
   background-color: #f4eae3ab;
   border-radius: 12px;
@@ -85,7 +85,7 @@ header p {
   box-shadow: 0 4px 10px rgba(104, 74, 72, 0.2);
 }
 
- .lid-interior {
+.lid-interior {
   width: 100%;
   height: 100%;
   background: transparent;
@@ -224,7 +224,49 @@ footer p {
     width: 95%;
   }
 
+  .palette-lid {
+    height: 130px;
+  }
+
+  .palette-interior {
+    padding: 12px;
+  }
+
   .eyeshadows {
-    gap: 8px;
-}
+    gap: 12px;
+  }
+
+  .applicator-handle {
+    width: 150px;
+  }
+
+  /* Header */
+  header {
+    padding: 28px 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  header p {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  /* Product section */
+  .product {
+    padding: 28px 12px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 20px 12px;
+  }
+
+  footer p {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
 }
